@@ -122,6 +122,20 @@
   @media (min-width: 1200px) { #portfolio .pp-project-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
   @media (prefers-reduced-motion:reduce) { #portfolio .pp-project-card,#portfolio .pp-project-filters button { transition:none; } #portfolio .pp-project-card:hover { transform:none; } }
 </style>
+<style id="classic-project-screenshot-styles">
+#portfolio .pp-project-card.has-project-proof .pp-project-visual {min-height:64px;padding:9px 16px}
+#portfolio .pp-project-card.has-project-proof .pp-project-icon {width:42px;height:42px;flex-basis:42px;border-radius:9px}
+#portfolio .pp-project-card.has-project-proof .pp-project-icon i {font-size:22px}
+#portfolio .project-proof {margin:3px 0 17px;min-width:0}
+#portfolio .project-proof-main {display:block;aspect-ratio:16/10;border:1px solid #c9d9ea;background:#eef4f9;border-radius:7px;overflow:hidden}
+#portfolio .project-proof-main img {display:block;width:100%;height:100%;object-fit:contain;transition:transform .22s ease}
+#portfolio .project-proof-main:hover img {transform:scale(1.025)}
+#portfolio .project-proof-meta {display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px 9px;align-items:baseline;font-size:11px;color:#52677c;margin-top:8px;line-height:1.45}
+#portfolio .project-proof-meta a,#portfolio .project-proof-links a {font-weight:700;color:#0d638f;text-decoration:underline;text-underline-offset:2px}
+#portfolio .project-proof-links {display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:7px;font-size:11px}
+#portfolio .project-proof a:focus-visible {outline:3px solid #149ddd;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){#portfolio .project-proof-main img{transition:none}#portfolio .project-proof-main:hover img{transform:none}}
+</style>
 </head>
 
 <body>
@@ -431,80 +445,80 @@
           </div>
           <p class="visually-hidden" aria-live="polite" id="pp-project-status">13 projects shown.</p>
           <div class="pp-project-grid">
-            <article class="pp-project-card" data-project-category="healthcare software" aria-labelledby="pp-project-8" data-featured="true">
+            <article class="pp-project-card has-project-proof" data-project-category="healthcare software" aria-labelledby="pp-project-8" data-featured="true">
               <div class="pp-project-visual">
                 <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-phone"></i></span>
                 <span class="pp-project-category">Healthcare</span>
               </div>
               <div class="pp-project-content">
                 <p class="pp-project-role">Sole designer &amp; developer</p>
-                <h4 id="pp-project-8">Hospital patient engagement app</h4>
+                <h4 id="pp-project-8">Hospital patient engagement app</h4><figure class="project-proof"><a class="project-proof-main" href="assets/projects/app-gallery.webp" target="_blank" rel="noopener noreferrer" aria-label="Open Onboarding, sign-in &amp; home screenshot in a new tab"><img src="assets/projects/app-gallery.webp" alt="Three Kadisco patient engagement app screens: onboarding, sign-in and patient services landing page" loading="lazy" decoding="async"></a><figcaption class="project-proof-meta"><span>Onboarding, sign-in &amp; home</span><a href="assets/projects/app-gallery.webp" target="_blank" rel="noopener noreferrer" aria-label="View screenshot (opens in a new tab)">View screenshot</a></figcaption><div class="project-proof-links" aria-label="Additional screenshots"><a href="assets/projects/app-onboarding.webp" target="_blank" rel="noopener noreferrer" aria-label="Onboarding (opens in a new tab)">Onboarding</a><a href="assets/projects/app-signin.webp" target="_blank" rel="noopener noreferrer" aria-label="Sign-in (opens in a new tab)">Sign-in</a><a href="assets/projects/app-home.webp" target="_blank" rel="noopener noreferrer" aria-label="Home (opens in a new tab)">Home</a></div></figure>
                 <p class="pp-project-description">Designed and developed the complete mobile application independently, taking ownership of its design and implementation, including appointment booking, medical record access and patient notifications.</p>
                 <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Mobile app</li><li>UI/UX design</li><li>Patient engagement</li></ul>
               </div>
             </article>
-            <article class="pp-project-card" data-project-category="healthcare" aria-labelledby="pp-project-0">
+            <article class="pp-project-card has-project-proof" data-project-category="healthcare" aria-labelledby="pp-project-0">
               <div class="pp-project-visual">
                 <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-hospital"></i></span>
                 <span class="pp-project-category">Healthcare</span>
               </div>
               <div class="pp-project-content">
-                <h4 id="pp-project-0">HMIS, LIS &amp; PACS integration</h4>
+                <h4 id="pp-project-0">HMIS, LIS &amp; PACS integration</h4><figure class="project-proof"><a class="project-proof-main" href="assets/projects/orthanc-pacs.webp" target="_blank" rel="noopener noreferrer" aria-label="Open PACS interface · patient data removed screenshot in a new tab"><img src="assets/projects/orthanc-pacs.webp" alt="Orthanc PACS study search interface with all patient records withheld" loading="lazy" decoding="async"></a><figcaption class="project-proof-meta"><span>PACS interface · patient data removed</span><a href="assets/projects/orthanc-pacs.webp" target="_blank" rel="noopener noreferrer" aria-label="View screenshot (opens in a new tab)">View screenshot</a></figcaption></figure>
                 <p class="pp-project-description">Supporting connected laboratory, radiology and pharmacy workflows through hospital information systems.</p>
                 <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>HMIS</li><li>LIS</li><li>PACS</li></ul>
               </div>
             </article>
-            <article class="pp-project-card" data-project-category="healthcare" aria-labelledby="pp-project-7">
+            <article class="pp-project-card has-project-proof" data-project-category="healthcare" aria-labelledby="pp-project-7">
               <div class="pp-project-visual">
                 <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-grid-1x2"></i></span>
                 <span class="pp-project-category">Healthcare</span>
               </div>
               <div class="pp-project-content">
-                <h4 id="pp-project-7">ERPNext for hospital operations</h4>
+                <h4 id="pp-project-7">ERPNext for hospital operations</h4><figure class="project-proof"><a class="project-proof-main" href="assets/projects/erpnext-support.webp" target="_blank" rel="noopener noreferrer" aria-label="Open Support workspace screenshot in a new tab"><img src="assets/projects/erpnext-support.webp" alt="ERPNext support workspace for issues, maintenance and service-level agreements" loading="lazy" decoding="async"></a><figcaption class="project-proof-meta"><span>Support workspace</span><a href="assets/projects/erpnext-support.webp" target="_blank" rel="noopener noreferrer" aria-label="View screenshot (opens in a new tab)">View screenshot</a></figcaption><div class="project-proof-links" aria-label="Additional screenshots"><a href="assets/projects/erpnext-issue.webp" target="_blank" rel="noopener noreferrer" aria-label="New issue form (opens in a new tab)">New issue form</a></div></figure>
                 <p class="pp-project-description">Customizing ERP modules and workflows around healthcare and administrative processes.</p>
                 <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>ERPNext</li><li>Workflow design</li></ul>
               </div>
             </article>
-            <article class="pp-project-card" data-project-category="data" aria-labelledby="pp-project-1">
+            <article class="pp-project-card has-project-proof" data-project-category="data" aria-labelledby="pp-project-1">
               <div class="pp-project-visual">
                 <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-bar-chart-line"></i></span>
                 <span class="pp-project-category">Data &amp; analytics</span>
               </div>
               <div class="pp-project-content">
-                <h4 id="pp-project-1">Executive dashboards &amp; MIS</h4>
+                <h4 id="pp-project-1">Executive dashboards &amp; MIS</h4><figure class="project-proof"><a class="project-proof-main" href="assets/projects/superset.webp" target="_blank" rel="noopener noreferrer" aria-label="Open Superset dashboard library screenshot in a new tab"><img src="assets/projects/superset.webp" alt="Apache Superset home showing dashboards and charts" loading="lazy" decoding="async"></a><figcaption class="project-proof-meta"><span>Superset dashboard library</span><a href="assets/projects/superset.webp" target="_blank" rel="noopener noreferrer" aria-label="View screenshot (opens in a new tab)">View screenshot</a></figcaption><div class="project-proof-links" aria-label="Additional screenshots"><a href="assets/projects/metabase.webp" target="_blank" rel="noopener noreferrer" aria-label="Metabase sign-in (opens in a new tab)">Metabase sign-in</a></div></figure>
                 <p class="pp-project-description">Developing SQL-based reporting and dashboard solutions for management decision-making.</p>
                 <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>SQL</li><li>MIS</li><li>Dashboards</li></ul>
               </div>
             </article>
-            <article class="pp-project-card" data-project-category="infrastructure" aria-labelledby="pp-project-2">
+            <article class="pp-project-card has-project-proof" data-project-category="infrastructure" aria-labelledby="pp-project-2">
               <div class="pp-project-visual">
                 <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-hdd-stack"></i></span>
                 <span class="pp-project-category">Infrastructure</span>
               </div>
               <div class="pp-project-content">
-                <h4 id="pp-project-2">Server installation &amp; VMware configuration</h4>
+                <h4 id="pp-project-2">Server installation &amp; VMware configuration</h4><figure class="project-proof"><a class="project-proof-main" href="assets/projects/vmware.webp" target="_blank" rel="noopener noreferrer" aria-label="Open ESXi sign-in screenshot in a new tab"><img src="assets/projects/vmware.webp" alt="VMware ESXi host client sign-in screen" loading="lazy" decoding="async"></a><figcaption class="project-proof-meta"><span>ESXi sign-in</span><a href="assets/projects/vmware.webp" target="_blank" rel="noopener noreferrer" aria-label="View screenshot (opens in a new tab)">View screenshot</a></figcaption></figure>
                 <p class="pp-project-description">Installing, configuring and managing server infrastructure and VMware virtualized environments to support reliable hospital systems.</p>
                 <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Server management</li><li>VMware</li></ul>
               </div>
             </article>
-            <article class="pp-project-card" data-project-category="infrastructure" aria-labelledby="pp-project-9">
+            <article class="pp-project-card has-project-proof" data-project-category="infrastructure" aria-labelledby="pp-project-9">
               <div class="pp-project-visual">
                 <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-activity"></i></span>
                 <span class="pp-project-category">Infrastructure</span>
               </div>
               <div class="pp-project-content">
-                <h4 id="pp-project-9">Zabbix monitoring</h4>
+                <h4 id="pp-project-9">Zabbix monitoring</h4><figure class="project-proof"><a class="project-proof-main" href="assets/projects/zabbix.webp" target="_blank" rel="noopener noreferrer" aria-label="Open Monitoring dashboard · redacted screenshot in a new tab"><img src="assets/projects/zabbix.webp" alt="Zabbix infrastructure monitoring dashboard with internal identifiers removed" loading="lazy" decoding="async"></a><figcaption class="project-proof-meta"><span>Monitoring dashboard · redacted</span><a href="assets/projects/zabbix.webp" target="_blank" rel="noopener noreferrer" aria-label="View screenshot (opens in a new tab)">View screenshot</a></figcaption></figure>
                 <p class="pp-project-description">Configuring Zabbix to monitor servers, network devices and service availability.</p>
                 <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Zabbix</li><li>Monitoring</li></ul>
               </div>
             </article>
-            <article class="pp-project-card" data-project-category="infrastructure" aria-labelledby="pp-project-3">
+            <article class="pp-project-card has-project-proof" data-project-category="infrastructure" aria-labelledby="pp-project-3">
               <div class="pp-project-visual">
                 <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-pc-display"></i></span>
                 <span class="pp-project-category">Infrastructure</span>
               </div>
               <div class="pp-project-content">
-                <h4 id="pp-project-3">MeshCentral remote management</h4>
+                <h4 id="pp-project-3">MeshCentral remote management</h4><figure class="project-proof"><a class="project-proof-main" href="assets/projects/meshcentral.webp" target="_blank" rel="noopener noreferrer" aria-label="Open Device management · redacted screenshot in a new tab"><img src="assets/projects/meshcentral.webp" alt="MeshCentral IT Control Center device management view with device identifiers removed" loading="lazy" decoding="async"></a><figcaption class="project-proof-meta"><span>Device management · redacted</span><a href="assets/projects/meshcentral.webp" target="_blank" rel="noopener noreferrer" aria-label="View screenshot (opens in a new tab)">View screenshot</a></figcaption></figure>
                 <p class="pp-project-description">Using MeshCentral to support remote endpoint administration and ICT troubleshooting.</p>
                 <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>MeshCentral</li><li>Remote support</li></ul>
               </div>
@@ -520,13 +534,13 @@
                 <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Wazuh</li><li>Security monitoring</li></ul>
               </div>
             </article>
-            <article class="pp-project-card" data-project-category="software data" aria-labelledby="pp-project-4">
+            <article class="pp-project-card has-project-proof" data-project-category="software data" aria-labelledby="pp-project-4">
               <div class="pp-project-visual">
                 <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-globe2"></i></span>
                 <span class="pp-project-category">Software · internship</span>
               </div>
               <div class="pp-project-content">
-                <h4 id="pp-project-4">Satellite Image Catalogue</h4>
+                <h4 id="pp-project-4">Satellite Image Catalogue</h4><figure class="project-proof"><a class="project-proof-main" href="assets/img/portfolio/Picturem.png" target="_blank" rel="noopener noreferrer" aria-label="Open Catalogue and map view screenshot in a new tab"><img src="assets/img/portfolio/Picturem.png" alt="Satellite image catalogue system showing geospatial search results and a map" loading="lazy" decoding="async"></a><figcaption class="project-proof-meta"><span>Catalogue and map view</span><a href="assets/img/portfolio/Picturem.png" target="_blank" rel="noopener noreferrer" aria-label="View screenshot (opens in a new tab)">View screenshot</a></figcaption></figure>
                 <p class="pp-project-description">A geospatial catalogue system built during my software engineering internship at SSGI.</p>
                 <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Django</li><li>PostgreSQL</li><li>Bootstrap</li></ul>
               </div>
