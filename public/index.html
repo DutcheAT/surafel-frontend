@@ -90,7 +90,39 @@
       ]
     }
   ]
-}</script></head>
+}</script><style id="classic-project-card-styles">
+  /* Scoped to the classic portfolio project collection. */
+  #portfolio .pp-projects { margin: 0 0 42px; }
+  #portfolio .pp-project-filters { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px; }
+  #portfolio .pp-project-filters button { padding:9px 15px; background:#fff; border:1px solid #d5e2ef; color:#173b6c; border-radius:6px; font:600 13px/1.4 "Open Sans",sans-serif; transition:background .18s ease,border-color .18s ease,color .18s ease; }
+  #portfolio .pp-project-filters button:hover { border-color:#149ddd; background:#eaf6fd; }
+  #portfolio .pp-project-filters button[aria-pressed="true"] { background:#173b6c; border-color:#173b6c; color:#fff; }
+  #portfolio .pp-project-filters button:focus-visible { outline:3px solid #149ddd; outline-offset:3px; }
+  #portfolio .pp-project-grid { display:grid; grid-template-columns:repeat(1,minmax(0,1fr)); gap:20px; align-items:stretch; }
+  #portfolio .pp-project-card { --project-ink:#173b6c; --project-tint:#eef4fc; --project-line:#bfd6ef; background:#fff; border:1px solid #dbe5f0; border-radius:11px; overflow:hidden; min-width:0; display:flex; flex-direction:column; box-shadow:0 4px 16px rgba(23,59,108,.045); transition:box-shadow .2s ease,transform .2s ease,border-color .2s ease; }
+  #portfolio .pp-project-card[hidden] { display:none !important; }
+  #portfolio .pp-project-card[data-project-category~="healthcare"] { --project-ink:#0e668f; --project-tint:#eaf6fc; --project-line:#b7ddef; }
+  #portfolio .pp-project-card[data-project-category~="data"] { --project-ink:#425291; --project-tint:#eff1fc; --project-line:#ccd3f2; }
+  #portfolio .pp-project-card[data-project-category~="infrastructure"] { --project-ink:#20527e; --project-tint:#edf5f9; --project-line:#c2ddeb; }
+  #portfolio .pp-project-card[data-featured="true"] { border-color:#82c6e9; }
+  #portfolio .pp-project-card:hover { transform:translateY(-3px); border-color:#9fc8e3; box-shadow:0 9px 24px rgba(23,59,108,.10); }
+  #portfolio .pp-project-visual { position:relative; isolation:isolate; overflow:hidden; min-height:101px; padding:17px 19px; display:flex; align-items:center; justify-content:space-between; gap:12px; background:linear-gradient(110deg,#fff 0%,var(--project-tint) 100%); border-bottom:1px solid var(--project-line); }
+  #portfolio .pp-project-visual:before { content:""; position:absolute; width:140px; height:140px; border-radius:50%; border:1px solid var(--project-line); right:-38px; top:-84px; z-index:-1; box-shadow:0 0 0 15px rgba(255,255,255,.44),0 0 0 30px rgba(255,255,255,.32); }
+  #portfolio .pp-project-icon { width:62px; height:62px; display:grid; place-items:center; flex:0 0 62px; border-radius:14px; color:var(--project-ink); background:var(--project-tint); border:1px solid var(--project-line); }
+  #portfolio .pp-project-icon i { font-size:30px; line-height:1; }
+  #portfolio .pp-project-category { color:var(--project-ink); font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.055em; text-align:right; line-height:1.5; overflow-wrap:anywhere; }
+  #portfolio .pp-project-content { padding:19px 19px 20px; display:flex; flex-direction:column; flex:1; }
+  #portfolio .pp-project-role { margin:0 0 7px; color:#0877a5; font-weight:700; font-size:12px; line-height:1.4; }
+  #portfolio .pp-project-content h4 { font-size:19px; font-weight:700; line-height:1.33; color:#173b6c; margin:0 0 10px; overflow-wrap:break-word; }
+  #portfolio .pp-project-description { font-size:14px; color:#445367; line-height:1.65; margin:0 0 19px; overflow-wrap:break-word; }
+  #portfolio .pp-project-tags { list-style:none; display:flex; flex-wrap:wrap; gap:6px; padding:0; margin:auto 0 0; }
+  #portfolio .pp-project-tags li { background:#f2f6fb; border:1px solid #dfe8f2; border-radius:4px; padding:4px 8px; font-weight:600; font-size:11px; color:#38536f; line-height:1.4; }
+  #portfolio .pp-gallery-title { font-size:23px; font-weight:700; color:#173b6c; margin-bottom:20px; }
+  @media (min-width: 640px) { #portfolio .pp-project-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (min-width: 1200px) { #portfolio .pp-project-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+  @media (prefers-reduced-motion:reduce) { #portfolio .pp-project-card,#portfolio .pp-project-filters button { transition:none; } #portfolio .pp-project-card:hover { transform:none; } }
+</style>
+</head>
 
 <body>
 
@@ -354,7 +386,7 @@
                 <li>Problem-solving.</li>
                 <li>Excellent communication.</li>
                 <li>Adaptable to new technologies and eager to learn.</li>
-              <li>Healthcare &amp; enterprise systems: HMIS, Laboratory Information Systems (LIS), Picture Archiving and Communication Systems (PACS), ERPNext, clinical systems integration and business workflows.</li><li>Analytics &amp; databases: SQL, PostgreSQL, MongoDB, XAMPP, Metabase, Apache Superset, MIS and executive dashboards.</li><li>Software engineering: Python, Django, JavaScript, Node.js, PHP, HTML5, CSS3, Bootstrap, API integration, WordPress and CMS.</li><li>Mobile development: Flutter, Dart, Android Studio and mobile application development.</li><li>Servers &amp; virtualization: Server installation, configuration and management; VMware virtualization; network administration; Active Directory; backup management.</li><li>Monitoring &amp; remote management: Zabbix infrastructure monitoring, MeshCentral remote endpoint management, technical support and incident troubleshooting.</li><li>Development tools: Visual Studio Code, Git, GitHub and Android Studio.</li><li>Cybersecurity &amp; IT operations: Wazuh security monitoring, SIEM, log analysis, threat detection, access controls and ICT security operations.</li><li>Leadership &amp; team development: ICT team leadership, strategic planning, task prioritization, mentoring, stakeholder communication, collaboration and problem-solving.</li></ul>
+              </ul>
             </div>
 
             <h3 class="resume-title">Research Interests</h3><div class="resume-item"><h4>Data engineering, AI, ML, Data Analysis, Data Science &amp; intelligent healthcare systems</h4><p>I am interested in scalable data pipelines, healthcare data interoperability, predictive analytics and explainable AI for reliable decision support in resource-constrained environments.</p></div><h3 class="resume-title">Languages and Hobbies</h3>
@@ -388,6 +420,165 @@
           <h2>Portfolio</h2>
           <p>Selected professional projects, healthcare ICT initiatives, academic projects and independent software development work.</p>
         </div>
+
+        <div class="pp-projects">
+          <div class="pp-project-filters" role="group" aria-label="Filter selected projects">
+            <button type="button" aria-pressed="true" data-project-filter="all">All projects</button>
+            <button type="button" aria-pressed="false" data-project-filter="healthcare">Healthcare</button>
+            <button type="button" aria-pressed="false" data-project-filter="infrastructure">Infrastructure</button>
+            <button type="button" aria-pressed="false" data-project-filter="data">Data &amp; analytics</button>
+            <button type="button" aria-pressed="false" data-project-filter="software">Software</button>
+          </div>
+          <p class="visually-hidden" aria-live="polite" id="pp-project-status">13 projects shown.</p>
+          <div class="pp-project-grid">
+            <article class="pp-project-card" data-project-category="healthcare software" aria-labelledby="pp-project-8" data-featured="true">
+              <div class="pp-project-visual">
+                <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-phone"></i></span>
+                <span class="pp-project-category">Healthcare</span>
+              </div>
+              <div class="pp-project-content">
+                <p class="pp-project-role">Sole designer &amp; developer</p>
+                <h4 id="pp-project-8">Hospital patient engagement app</h4>
+                <p class="pp-project-description">Designed and developed the complete mobile application independently, taking ownership of its design and implementation, including appointment booking, medical record access and patient notifications.</p>
+                <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Mobile app</li><li>UI/UX design</li><li>Patient engagement</li></ul>
+              </div>
+            </article>
+            <article class="pp-project-card" data-project-category="healthcare" aria-labelledby="pp-project-0">
+              <div class="pp-project-visual">
+                <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-hospital"></i></span>
+                <span class="pp-project-category">Healthcare</span>
+              </div>
+              <div class="pp-project-content">
+                <h4 id="pp-project-0">HMIS, LIS &amp; PACS integration</h4>
+                <p class="pp-project-description">Supporting connected laboratory, radiology and pharmacy workflows through hospital information systems.</p>
+                <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>HMIS</li><li>LIS</li><li>PACS</li></ul>
+              </div>
+            </article>
+            <article class="pp-project-card" data-project-category="healthcare" aria-labelledby="pp-project-7">
+              <div class="pp-project-visual">
+                <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-grid-1x2"></i></span>
+                <span class="pp-project-category">Healthcare</span>
+              </div>
+              <div class="pp-project-content">
+                <h4 id="pp-project-7">ERPNext for hospital operations</h4>
+                <p class="pp-project-description">Customizing ERP modules and workflows around healthcare and administrative processes.</p>
+                <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>ERPNext</li><li>Workflow design</li></ul>
+              </div>
+            </article>
+            <article class="pp-project-card" data-project-category="data" aria-labelledby="pp-project-1">
+              <div class="pp-project-visual">
+                <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-bar-chart-line"></i></span>
+                <span class="pp-project-category">Data &amp; analytics</span>
+              </div>
+              <div class="pp-project-content">
+                <h4 id="pp-project-1">Executive dashboards &amp; MIS</h4>
+                <p class="pp-project-description">Developing SQL-based reporting and dashboard solutions for management decision-making.</p>
+                <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>SQL</li><li>MIS</li><li>Dashboards</li></ul>
+              </div>
+            </article>
+            <article class="pp-project-card" data-project-category="infrastructure" aria-labelledby="pp-project-2">
+              <div class="pp-project-visual">
+                <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-hdd-stack"></i></span>
+                <span class="pp-project-category">Infrastructure</span>
+              </div>
+              <div class="pp-project-content">
+                <h4 id="pp-project-2">Server installation &amp; VMware configuration</h4>
+                <p class="pp-project-description">Installing, configuring and managing server infrastructure and VMware virtualized environments to support reliable hospital systems.</p>
+                <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Server management</li><li>VMware</li></ul>
+              </div>
+            </article>
+            <article class="pp-project-card" data-project-category="infrastructure" aria-labelledby="pp-project-9">
+              <div class="pp-project-visual">
+                <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-activity"></i></span>
+                <span class="pp-project-category">Infrastructure</span>
+              </div>
+              <div class="pp-project-content">
+                <h4 id="pp-project-9">Zabbix monitoring</h4>
+                <p class="pp-project-description">Configuring Zabbix to monitor servers, network devices and service availability.</p>
+                <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Zabbix</li><li>Monitoring</li></ul>
+              </div>
+            </article>
+            <article class="pp-project-card" data-project-category="infrastructure" aria-labelledby="pp-project-3">
+              <div class="pp-project-visual">
+                <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-pc-display"></i></span>
+                <span class="pp-project-category">Infrastructure</span>
+              </div>
+              <div class="pp-project-content">
+                <h4 id="pp-project-3">MeshCentral remote management</h4>
+                <p class="pp-project-description">Using MeshCentral to support remote endpoint administration and ICT troubleshooting.</p>
+                <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>MeshCentral</li><li>Remote support</li></ul>
+              </div>
+            </article>
+            <article class="pp-project-card" data-project-category="infrastructure" aria-labelledby="pp-project-10">
+              <div class="pp-project-visual">
+                <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-shield-check"></i></span>
+                <span class="pp-project-category">Infrastructure</span>
+              </div>
+              <div class="pp-project-content">
+                <h4 id="pp-project-10">Wazuh security monitoring</h4>
+                <p class="pp-project-description">Configuring Wazuh for centralized security monitoring, endpoint visibility, log analysis and threat detection.</p>
+                <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Wazuh</li><li>Security monitoring</li></ul>
+              </div>
+            </article>
+            <article class="pp-project-card" data-project-category="software data" aria-labelledby="pp-project-4">
+              <div class="pp-project-visual">
+                <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-globe2"></i></span>
+                <span class="pp-project-category">Software · internship</span>
+              </div>
+              <div class="pp-project-content">
+                <h4 id="pp-project-4">Satellite Image Catalogue</h4>
+                <p class="pp-project-description">A geospatial catalogue system built during my software engineering internship at SSGI.</p>
+                <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Django</li><li>PostgreSQL</li><li>Bootstrap</li></ul>
+              </div>
+            </article>
+            <article class="pp-project-card" data-project-category="software" aria-labelledby="pp-project-11">
+              <div class="pp-project-visual">
+                <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-gear"></i></span>
+                <span class="pp-project-category">Software · capstone</span>
+              </div>
+              <div class="pp-project-content">
+                <h4 id="pp-project-11">Agricultural machinery rental platform</h4>
+                <p class="pp-project-description">A software engineering capstone focused on connecting agricultural machinery rental needs with a digital platform.</p>
+                <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Software engineering</li><li>Agriculture</li></ul>
+              </div>
+            </article>
+            <article class="pp-project-card" data-project-category="software" aria-labelledby="pp-project-5">
+              <div class="pp-project-visual">
+                <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-file-earmark-text"></i></span>
+                <span class="pp-project-category">Software · independent</span>
+              </div>
+              <div class="pp-project-content">
+                <h4 id="pp-project-5">Web-based plagiarism detection system</h4>
+                <p class="pp-project-description">A self-initiated project exploring software for identifying potential text similarity and plagiarism.</p>
+                <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Web development</li><li>Text analysis</li></ul>
+              </div>
+            </article>
+            <article class="pp-project-card" data-project-category="software" aria-labelledby="pp-project-12">
+              <div class="pp-project-visual">
+                <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-compass"></i></span>
+                <span class="pp-project-category">Software · independent</span>
+              </div>
+              <div class="pp-project-content">
+                <h4 id="pp-project-12">Mobile navigation application</h4>
+                <p class="pp-project-description">A self-initiated mobile application focused on navigation experiences.</p>
+                <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Mobile development</li><li>Navigation</li></ul>
+              </div>
+            </article>
+            <article class="pp-project-card" data-project-category="software" aria-labelledby="pp-project-6">
+              <div class="pp-project-visual">
+                <span class="pp-project-icon" aria-hidden="true"><i class="bi bi-boxes"></i></span>
+                <span class="pp-project-category">Software · academic</span>
+              </div>
+              <div class="pp-project-content">
+                <h4 id="pp-project-6">Resource center management system</h4>
+                <p class="pp-project-description">A web-based system developed as a software engineering course project.</p>
+                <ul class="pp-project-tags" aria-label="Technologies and focus areas"><li>Web development</li><li>Information systems</li></ul>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <h3 class="pp-gallery-title">Project screenshots</h3>
 
         <div class="row" data-aos="fade-up">
           <div class="col-lg-12 d-flex justify-content-center">
@@ -507,7 +698,7 @@
 
         </div>
 
-      <div class="row mt-4"><div class="col-lg-6"><div class="mb-4"><h4>HMIS, LIS &amp; PACS integration</h4><p>Supporting connected laboratory, radiology and pharmacy workflows through hospital information systems.</p></div><div class="mb-4"><h4>Executive dashboards &amp; MIS</h4><p>Developing SQL-based reporting and dashboard solutions for management decision-making.</p></div><div class="mb-4"><h4>Server installation &amp; VMware configuration</h4><p>Installing, configuring and managing server infrastructure and VMware virtualized environments to support reliable hospital systems.</p></div><div class="mb-4"><h4>MeshCentral remote management</h4><p>Using MeshCentral to support remote endpoint administration and ICT troubleshooting.</p></div><div class="mb-4"><h4>Satellite Image Catalogue</h4><p>A geospatial catalogue system built during my software engineering internship at SSGI.</p></div><div class="mb-4"><h4>Web-based plagiarism detection system</h4><p>A self-initiated project exploring software for identifying potential text similarity and plagiarism.</p></div><div class="mb-4"><h4>Resource center management system</h4><p>A web-based system developed as a software engineering course project.</p></div></div><div class="col-lg-6"><div class="mb-4"><h4>ERPNext for hospital operations</h4><p>Customizing ERP modules and workflows around healthcare and administrative processes.</p></div><div class="mb-4"><h4>Hospital patient engagement app</h4><p>Designed and developed the complete mobile application independently, taking ownership of its design and implementation, including appointment booking, medical record access and patient notifications.</p></div><div class="mb-4"><h4>Zabbix monitoring</h4><p>Configuring Zabbix to monitor servers, network devices and service availability.</p></div><div class="mb-4"><h4>Wazuh security monitoring</h4><p>Configuring Wazuh for centralized security monitoring, endpoint visibility, log analysis and threat detection.</p></div><div class="mb-4"><h4>Agricultural machinery rental platform</h4><p>A software engineering capstone focused on connecting agricultural machinery rental needs with a digital platform.</p></div><div class="mb-4"><h4>Mobile navigation application</h4><p>A self-initiated mobile application focused on navigation experiences.</p></div></div></div></div>
+      </div>
     </section><!-- End Portfolio Section -->
 
     <!-- ======= Services Section ======= -->
@@ -758,6 +949,31 @@
 
   
 
-<script src="portfolio-assistant.js" defer></script></body>
+<script src="portfolio-assistant.js" defer></script><script id="classic-project-filters">
+(function () {
+  var section = document.querySelector('#portfolio .pp-projects');
+  if (!section) return;
+  var buttons = Array.from(section.querySelectorAll('[data-project-filter]'));
+  var cards = Array.from(section.querySelectorAll('[data-project-category]'));
+  var status = section.querySelector('#pp-project-status');
+  buttons.forEach(function(button) {
+    button.addEventListener('click', function() {
+      var filter = button.dataset.projectFilter;
+      buttons.forEach(function(item) {
+        item.setAttribute('aria-pressed', String(item === button));
+      });
+      var count = 0;
+      cards.forEach(function(card) {
+        var show = filter === 'all' || card.dataset.projectCategory.split(' ').includes(filter);
+        card.hidden = !show;
+        if (show) count++;
+      });
+      status.textContent = count + (count === 1 ? ' project shown.' : ' projects shown.');
+      if (window.AOS && typeof window.AOS.refresh === 'function') window.AOS.refresh();
+    });
+  });
+})();
+</script>
+</body>
 
 </html>
